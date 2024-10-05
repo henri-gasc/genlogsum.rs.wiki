@@ -1,0 +1,1 @@
+Clone the repository and use `cargo doc --no-deps --document-private-items` to view the documentation
